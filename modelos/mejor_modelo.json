@@ -1,0 +1,12 @@
+{
+ "tipo": "transfer",
+ "clases": [
+  "De canto con bulbo",
+  "De canto sin bulbo",
+  "Elíptica en cigarro",
+  "Elíptica redonda",
+  "Espiral abierta",
+  "Espiral barrada",
+  "En fusión"
+ ]
+}
